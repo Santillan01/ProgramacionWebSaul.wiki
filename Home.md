@@ -15,6 +15,7 @@ Estructura básica de un proyecto
 
 django
 ├───manage.py
+
 └───miproyecto
         settings.py
         urls.py
