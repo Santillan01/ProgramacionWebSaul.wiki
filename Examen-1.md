@@ -15,7 +15,6 @@ Estructura básica de un proyecto
 
 django
 ├───manage.py
-
 └───miproyecto
         settings.py
         urls.py
@@ -47,6 +46,8 @@ python manage.py startapp nombreapp
 python manage.py createsuperuser
 
 3. Explique la diferencia de utilizar urls global y urls local
+global son todas las del proyecto
+local se generar dentro de la aplicacion
 
 4. Escriba un patrón de url para una vista basada en función
 def list(request):
