@@ -1,5 +1,13 @@
-Instrucciones:
-Leer detalladamente los reactivos y responder de manera correcta lo solicitado en los reactivos
+**# Programacion WEB**
+
+Profesor: Ray Brunett Parra Galaviz
+Alumno: Santillan Gil Saul Ivan
+Matricula: 13210413
+
+I. Instrucciones:
+Leer detalladamente los reactivos y responder de manera correcta lo solicitado en los
+reactivos
+
 
 1. Dibuje un árbol con la estructura básica de un proyecto y una aplicación de Django
 
